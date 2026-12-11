@@ -1,11 +1,13 @@
-<div align="center">
+# LexIA Paraguay (Android App)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+LexIA Paraguay is an advanced legal assistant and intelligence platform designed for the legal practice in Paraguay. Built natively in Kotlin and Jetpack Compose.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Core Features & Modules
+- **Honorarios (Ley 1376/88)**: Judicial calculator, extrajudicial verifier, and quotation tool based on the official lawyer aranzel and updated MTESS minimum daily wage (Res. 670/2026).
+- **Jurisprudencia CSJ**: Search and explore Supreme Court cases (Civil, Penal, Constitutional) since 1995.
+- **Vigilancia de Expedientes**: Automated monitoring of Supreme Court cases with secure credential linkage.
+- **Generador de Contratos**: Standardized contracts and legal documents adapted to Paraguayan civil and labor laws.
+- **Asistente IA**: Specialized AI legal chat with references to official sources and doctrines.
+- **Calculadoras Legales**: Labor liquidation (Ley 213/93), executive judgment interest, MTESS fines, and sentence prediction simulator.
+- **Anonimizador Local**: Personal data protection adhering to Ley N° 7593/2025 directly on-device.
+- **Fuentes Oficiales**: Direct integration with BACN, Poder Judicial, and CSJ portals.

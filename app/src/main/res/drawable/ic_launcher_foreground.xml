@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Corporate Gold Scales of Justice centered in 66dp safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E4CB93"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,30 L54,74 M40,74 L68,74 M36,38 L54,33 L72,38 M36,38 L28,55 L44,55 Z M72,38 L64,55 L80,55 Z" />
+    <path
+        android:fillColor="#C9A45C"
+        android:pathData="M28,55 A8,4 0 0,0 44,55 Z M64,55 A8,4 0 0,0 80,55 Z" />
+</vector>
